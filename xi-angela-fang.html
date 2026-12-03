@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Xi (Angela) Fang’s portfolio of writing, research and women’s rights advocacy in Tāmaki Makaurau, Aotearoa.">
+<title>Xi (Angela) Fang · Writing, research & advocacy</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+
+:root{color-scheme:light;--paper:#f7f6f1;--ink:#1e253a;--soft:#49546b;--line:#bfc8d6;--blue:#25379d;--pale:#e5e9fb;--display:"Instrument Serif",Georgia,serif;--body:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--body)}
+a{color:var(--blue);text-underline-offset:.24em}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid #a24126;outline-offset:4px}
+[hidden]{display:none!important}
+.shell{width:min(100% - 3rem,1120px);margin-inline:auto}
+.top{position:sticky;top:0;z-index:1;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav,footer .shell{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.85rem}
+.brand{font:1.8rem var(--display);color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand span,h1 span{color:var(--blue)}
+nav{display:flex;flex-wrap:wrap;gap:clamp(.65rem,3vw,2rem)}
+nav a{color:var(--ink);font-size:.9rem;font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding-block:clamp(4.6rem,12vw,9rem) clamp(4rem,9vw,7rem)}
+.label{color:var(--blue);font-size:.88rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+h1,h2,h3,.lede{font-family:var(--display);font-weight:400;line-height:1}
+h1{font-size:clamp(4.4rem,14vw,11rem);letter-spacing:-.045em;margin:.16em 0 .23em}
+h2{font-size:clamp(3rem,7vw,5.2rem);letter-spacing:-.025em;margin:0 0 1.9rem}
+h3{font-size:clamp(1.8rem,3vw,2.5rem);margin:.45rem 0 .85rem}
+.hero-bottom,.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,7vw,6rem)}
+.hero-bottom{border-top:1px solid var(--line);padding-top:1.6rem}
+.hero-bottom p{max-width:40ch;margin-top:0}
+.lede{font-size:clamp(2.2rem,5vw,3.7rem);margin:.15em 0 .45em;max-width:16ch}
+.button{display:inline-block;background:var(--blue);color:white;border-radius:999px;padding:.65rem 1.2rem;text-decoration:none;font-weight:700}
+.button:hover{background:#17246e}
+.section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.work{background:var(--pale)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.cards article{display:flex;flex-direction:column;padding:clamp(1.15rem,3vw,2rem);background:var(--paper);border-top:4px solid var(--blue)}
+.cards article p:not(.label){margin-top:0}
+.cards a{margin-top:auto;padding-top:.5rem;font-weight:700}
+.reading{margin-top:1.75rem}
+details{border-top:1px solid var(--line);padding:.75rem 0}
+summary{cursor:pointer;font-weight:700;padding:.35rem 0}
+summary:hover{color:var(--blue)}
+summary small,.muted{color:var(--soft);font-size:.9rem;font-weight:500}
+.role summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.25rem 1rem;list-style:none}
+.role summary::-webkit-details-marker{display:none}
+.role summary::after{content:"+";grid-column:2;grid-row:1 / span 2;color:var(--blue);font-size:1.35rem}
+.role[open] summary::after{content:"−"}
+.role summary small{grid-column:1}
+.role p{margin:.35rem 2rem .5rem 0;max-width:68ch}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filters button{font:inherit;font-weight:600;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer}
+.filters button:hover,.filters button[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}
+.status{color:var(--soft);font-size:.9rem;margin:.7rem 0 1rem}
+.status:empty{display:none}
+.awards{background:#202b55;color:#fff}
+.awards details{border-color:#67719a}
+.awards summary:hover,.awards .muted{color:#dce3ff}
+.awards li{margin:.4rem 0}
+.about details:last-child{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line)}
+.skip{position:absolute;left:1rem;top:-10rem;z-index:2;background:white;padding:.5rem}
+.skip:focus{top:1rem}
+@media(max-width:720px){.cards,.hero-bottom,.about{grid-template-columns:1fr}.hero-bottom,.about{gap:1.15rem}.hero-bottom p{max-width:44ch}}
+@media(max-width:490px){.shell{width:calc(100% - 2rem)}.nav{align-items:flex-start;flex-direction:column;gap:.25rem}.hero{padding-top:3rem}html{scroll-padding-top:6.5rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.hero{position:relative}
+.hero h1{font-size:clamp(3.8rem,11vw,9rem);max-width:12ch}
+.hero h1 em{font-weight:400;color:var(--blue)}
+.hero-index{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:2.5rem}
+.hero-index a{background:#e5e9fb;border-radius:999px;padding:.45rem .85rem;text-decoration:none;font-weight:600;font-size:.9rem}
+.hero-index a:hover{background:var(--blue);color:#fff}
+.stories{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(1rem,6vw,5rem)}
+.stories h2{margin-bottom:1rem}
+.story-list{background:#f3e8d9;padding:1rem clamp(1rem,4vw,2.5rem);border-radius:1.5rem}
+.story-list details:first-child{border-top:0}
+.story-list summary{font-family:var(--display);font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.18;font-weight:400}
+.story-list p{max-width:64ch}
+.search{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin-top:1rem;font-weight:700}
+.search input{font:inherit;font-weight:400;background:white;color:var(--ink);border:1px solid var(--line);border-radius:.55rem;padding:.45rem .7rem;width:min(100%,20rem)}
+@media(max-width:720px){.stories{grid-template-columns:1fr}}
+@media(max-width:380px){nav{gap:.45rem}nav a{font-size:.82rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="shell nav">
+<a class="brand" href="#main">Xi (Angela) Fang<span>.</span></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#stories">Stories</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#about">About</a></nav>
+</div></header>
+<main id="main">
+<section class="shell hero" aria-labelledby="name">
+<p class="label">Tāmaki Makaurau, Aotearoa</p>
+<h1 id="name">Xi <em>(Angela)</em> Fang<span>.</span></h1>
+<div class="hero-bottom"><p class="lede">I write, research, and advocate for women’s rights.</p><div><p>I study law and science at the University of Auckland. My work spans endometriosis advocacy, investigative writing, and research on volcanic eruptions.</p><a class="button" href="#work">Explore my work</a></div></div>
+<div class="hero-index"><a href="#work">The essay that won the Rod Oram Prize</a><a href="#stories">How a skate festival began</a><a href="#experience">From the lab to Parliament</a></div>
+</section>
+<section id="work" class="work"><div class="shell section">
+<h2>Selected work</h2>
+<div class="cards">
+<article><p class="label">Writing · Newsroom</p><h3>Building houses that we can call homes</h3><p>My essay on the warmth and stability a home gives families won the 2026 Rod Oram Memorial Essay Prize.</p><a href="https://newsroom.co.nz/2026/05/19/winning-essay-building-houses-that-we-can-call-homes/">Read the essay</a></article>
+<article><p class="label">Advocacy · EndoWarriors</p><h3>Taking endometriosis advocacy to Parliament</h3><p>I helped build a petition that drew more than 6,000 signatures and interviewed people living with endometriosis about their experiences.</p><a href="https://selectcommittees.parliament.nz/view/SelectCommitteeReport/54ecf7c6-8d84-426a-e2c6-08df18f3064d">Read the committee report</a></article>
+<article><p class="label">Research · University of Auckland</p><h3>Reading the record in volcanic ash</h3><p>I classified tephra and identified minerals under a microscope for research into climate change and gas release during large eruptions.</p><a href="#volcanic-research">See the research role</a></article>
+</div>
+<details class="reading"><summary>More writing and features</summary><ul>
+<li><a href="https://www.nzdoctor.co.nz/article/opinion/endometriosis-guideline-alone-wont-end-decade-long-waits">Endometriosis guideline alone won’t end decade-long waits</a> · NZ Doctor</li>
+<li><a href="https://www.scoop.co.nz/stories/PO2609/S00023/the-longest-wait-what-new-zealand-still-owes-to-120000-people-with-endometriosis.htm">The Longest Wait: What New Zealand Still Owes To 120,000 People With Endometriosis</a> · Scoop</li>
+<li><a href="https://www.amazon.com/dp/B0FRMXD2DB">Unsent (But Meant to Be Read)</a> · Amazon</li>
+<li><a href="https://www.ywca.org.nz/our-stories/angela-fang-%E6%88%BF%E6%99%B0-y25-stories-series-2026/">Angela Fang on Fighting for Change and Finding Joy</a> · YWCA interview</li>
+</ul><p>Other outlets include Health Affairs Forefront, One Story, Turbine | Kapohau, Gyroscope Review, and Clerestory Press.</p></details>
+</div></section>
+<section id="stories" class="shell section stories" aria-labelledby="stories-title">
+<div><p class="label">Behind the work</p><h2 id="stories-title">Three stories</h2><p>How a skate festival, a petition and a tray of volcanic ash fit into my life in Tāmaki Makaurau.</p></div>
+<div class="story-list">
+<details open><summary>Making room at the skatepark</summary><p>I co-founded the Auckland Women’s Skate Festival to give girls and women a place to learn and skate together. We built sessions for first-time skaters as well as experienced riders, and the festival went on to draw more than 200 participants annually. The work grew into broader advocacy through The Path to Women’s Opportunity.</p><a href="https://www.ywca.org.nz/our-stories/angela-fang-%E6%88%BF%E6%99%B0-y25-stories-series-2026/">Read my conversation with YWCA</a></details>
+<details><summary>Listening before taking a petition to Parliament</summary><p>As an EndoWarriors petitioner, I interviewed 100 people living with endometriosis and gathered more than 6,000 signatures. I’ve since written about what better clinical guidelines can achieve and why long waits for care still deserve attention.</p><a href="https://www.scoop.co.nz/stories/PO2609/S00023/the-longest-wait-what-new-zealand-still-owes-to-120000-people-with-endometriosis.htm">Read my commentary in Scoop</a></details>
+<details><summary>What I look for in a tray of volcanic ash</summary><p>At the University of Auckland, I sorted tephra samples, examined grains under a microscope and prepared material for FTIR spectroscopy. Identifying the minerals in volcanic deposits helps researchers piece together what happened during earlier eruptions.</p><a class="research-link" href="#volcanic-research">Explore the research role</a></details>
+</div></section>
+<section id="experience" class="shell section"><h2>Experience</h2>
+<div class="filters" role="group" aria-label="Filter experience" hidden>
+<button type="button" data-filter="all" aria-pressed="true">All</button>
+<button type="button" data-filter="advocacy" aria-pressed="false">Advocacy</button>
+<button type="button" data-filter="writing" aria-pressed="false">Writing</button>
+<button type="button" data-filter="research" aria-pressed="false">Research</button>
+<button type="button" data-filter="community" aria-pressed="false">Community</button>
+<button type="button" data-filter="education" aria-pressed="false">Education</button>
+</div>
+<label class="search" hidden>Search roles <input type="search" placeholder="Try writing, TEDx, or Auckland"></label>
+<p id="results" class="status" role="status"></p>
+<div id="roles">
+<details class="role" data-category="advocacy"><summary><span>Campaign Leader</span><small>The Path to Women’s Opportunity · Feb 2026–present</small></summary><p>Lead an anti-domestic abuse campaign focused on survivor support and public awareness.</p></details>
+<details class="role" data-category="advocacy community"><summary><span>Chair</span><small>The Path to Women’s Opportunity · Nov 2024–present</small></summary><p>Lead a women’s advocacy organisation working across gender equity, survivor support, education, and community organising.</p></details>
+<details class="role" data-category="advocacy community"><summary><span>Co-Founder &amp; Director of Event Operations</span><small>The Path to Women’s Opportunity · Nov 2023–Nov 2024</small></summary><p>Co-founded the organisation and coordinated events, fundraising, and outreach.</p></details>
+<details class="role" data-category="education"><summary><span>Founder &amp; General Manager</span><small>Xcelerated Education · Jan 2025–present</small></summary><p>Design and oversee tailored academic programmes across IB, Cambridge, and NCEA curricula.</p></details>
+<details class="role" data-category="education"><summary><span>Tutor</span><small>Xcelerated Education · Jan 2024–present</small></summary><p>Support students with coursework, essays, and applications to academic programmes.</p></details>
+<details class="role" data-category="writing"><summary><span>Freelance Journalist &amp; Writer</span><small>Independent · Upwork, Fiverr, and nDash · Nov 2025–present</small></summary><p>Write and edit journalism, research-informed commentary, fiction, and literary nonfiction.</p></details>
+<details class="role" data-category="research" id="volcanic-research"><summary><span>Research Assistant</span><small>University of Auckland · Jul–Dec 2026</small></summary><p>Sorted tephra, identified minerals under a microscope, and prepared samples for FTIR spectroscopy as part of research into climate change and volcanic gas emissions.</p></details>
+<details class="role" data-category="research community"><summary><span>Local Pathways Fellow</span><small>SDSN Youth · Feb–Dec 2026</small></summary><p>Worked on locally led approaches to Sustainable Development Goal 11, including inclusive facilitation and community resource referral.</p></details>
+<details class="role" data-category="advocacy"><summary><span>Campaign Leader</span><small>EndoWarriors · Aug 2025–Nov 2026</small></summary><p>Coordinated a national advocacy campaign to improve recognition of endometriosis and access to care.</p></details>
+<details class="role" data-category="advocacy"><summary><span>Petitioner</span><small>EndoWarriors · Jul 2025–Nov 2026</small></summary><p>Drafted a petition, gathered more than 6,000 signatures, and interviewed 100 people living with endometriosis.</p></details>
+<details class="role" data-category="advocacy community"><summary><span>Youth Lead</span><small>EndoWarriors · Sep 2024–Nov 2026</small></summary><p>Supported youth-led projects on period poverty, menstrual health education, and endometriosis awareness.</p></details>
+<details class="role" data-category="community advocacy"><summary><span>Co-Founder</span><small>The Auckland Women’s Skate Festival · Nov 2023–May 2026</small></summary><p>Created a space for women and girls to skate together, from first-time skaters to experienced competitors. The festival drew more than 200 participants annually.</p></details>
+<details class="role" data-category="community"><summary><span>Team Lead</span><small>The Y (YMCA) · Jan–Dec 2024</small></summary><p>Team leadership internship in Auckland.</p></details>
+<details class="role" data-category="community"><summary><span>Lead Organiser &amp; Director</span><small>TEDxEpsom Women · Feb–Sep 2024</small></summary><p>Coordinated speakers and directed the inaugural event for an audience of more than 100.</p></details>
+<details class="role" data-category="research education"><summary><span>Team Lead</span><small>EVolocity · Mar–Oct 2023</small></summary><p>Led an EVolocity team as part of an apprenticeship.</p></details>
+<details class="role" data-category="writing community"><summary><span>Prose &amp; Fiction Reader</span><small>The Adroit Journal · Volunteering · Nov 2026–present</small></summary><p>Read prose and fiction submissions for the journal.</p></details>
+<details class="role" data-category="community"><summary><span>Leader &amp; Sidewalker</span><small>New Zealand Riding for the Disabled · Volunteering · Jul–Dec 2025</small></summary><p>Supported children during riding sessions.</p></details>
+<details class="role" data-category="community"><summary><span>Youth Lead</span><small>St John Ambulance · Volunteering · Dec 2025–Nov 2026</small></summary><p>Volunteered as a youth lead.</p></details>
+<details class="role" data-category="community"><summary><span>Volunteer</span><small>Elizabeth Knox Home and Hospital · Jul 2023–Jun 2024</small></summary><p>Volunteered in aged care.</p></details>
+</div></section>
+<section id="awards" class="awards"><div class="shell section"><h2>Awards &amp; honours</h2>
+<details open><summary>Writing</summary><ul>
+<li><strong>Rod Oram Memorial Essay Prize</strong> <span class="muted">· National winner · Newsroom · 2026</span></li>
+<li><strong>One Teen Story Writing Contest</strong> <span class="muted">· Runner-up · Second out of 900 submissions · 2026</span></li>
+<li><strong>Writers of the Future</strong> <span class="muted">· Silver Honorable Mention · 2026</span></li>
+<li><strong>Re-Draft Writing Competition</strong> <span class="muted">· Winner for The Last Square Foot · Clerestory Press · 2025</span></li>
+<li><strong>The New York Times Open Letter Contest</strong> <span class="muted">· Top 10% · 2024</span></li>
+<li><strong>Pivotal Essay Contest</strong> <span class="muted">· Top 5% in Ethics · 2023</span></li>
+<li><strong>The Queen’s Commonwealth Essay Competition</strong> <span class="muted">· Silver Award · 2023</span></li>
+<li><strong>Sir David Levene Essay Competition</strong> <span class="muted">· Certificate of Excellence · 2023</span></li>
+</ul></details>
+<details open><summary>Advocacy, community &amp; science</summary><ul>
+<li><strong>YWCA Y25</strong> <span class="muted">· Selected for the 2026 cohort</span></li>
+<li><strong>Outdoors Award</strong> <span class="muted">· Finalist with The Auckland Women’s Skate Festival · Recreation Aotearoa · 2026</span></li>
+<li><strong>Gary Ware Legacy Award for Human Rights</strong> <span class="muted">· Shortlist · Amnesty International Aotearoa New Zealand · 2025</span></li>
+<li><strong>The Young Courage Award</strong> <span class="muted">· Finalist · Raoul Wallenberg Academy · 2025</span></li>
+<li><strong>Climate Science Olympiad</strong> <span class="muted">· Finalist · 2023</span></li>
+</ul></details>
+<details open><summary>Scholarships &amp; school honours</summary><ul>
+<li><strong>Cora Wilding Scholarship</strong> <span class="muted">· Full scholarship · Toitū Tōtaranui · NZ$2,500</span></li>
+<li><strong>Dr Walter Bohl Scholarship</strong> <span class="muted">· Forfar Marine Programme · US$1,500</span></li>
+<li><strong>Ka Mahi Scholarship</strong> <span class="muted">· Full scholarship · Outward Bound New Zealand · NZ$5,000</span></li>
+<li><strong>Take Action Lab Scholarship</strong> <span class="muted">· Full scholarship · Tilting Futures · US$20,000</span></li>
+<li><strong>NCEA Drama Scholarship</strong> <span class="muted">· NZQA · 2023</span></li>
+<li><strong>Debating, Drama &amp; Writing Cultural Honours</strong> <span class="muted">· St Cuthbert’s College · 2023</span></li>
+</ul></details>
+</div></section>
+<section id="about" class="shell section about"><div><h2>About</h2><p class="lede">I’m interested in how institutions respond to the people who depend on them.</p><p>That question runs through my work on family violence, access to justice, and women’s health. I co-founded The Path to Women’s Opportunity and the Auckland Women’s Skate Festival. I also write fiction and literary nonfiction, and I’m a skydiver and certified open-water diver.</p>
+<p><a class="button" href="https://www.linkedin.com/in/angela-fang-a23b9824b/">Connect on LinkedIn</a></p></div><div>
+<details open><summary>Education</summary><p><strong>University of Auckland</strong><br>Conjoint Bachelor of Laws / Bachelor of Science, with studies in environmental science and geographic information science</p><p><strong>St Cuthbert’s College</strong><br>IB Diploma · 2019–2024</p></details>
+<details><summary>Courses and credentials</summary><ul><li>Iowa Young Writers’ Studio Summer Residential Program</li><li>U21 Global Citizens Programme</li><li>Certificate Member · New Zealand Professional Florists</li><li>First Aid · St John Ambulance</li><li>Psychological First Aid · National Child Traumatic Stress Network</li><li>Open Water Diver · SSI</li><li>DELF A2 · Alliance Française de Paris</li><li>ATCL Speech and Drama Diploma · Trinity College London</li></ul></details>
+<details><summary>Languages and professional interests</summary><p>Chinese and English (native or bilingual), French (professional working), Latin (limited working), and te reo Māori (elementary).</p><p>Educational consulting, project management, community organising, event planning, team leadership, journalism, and nonprofit advocacy.</p></details>
+</div></section>
+</main>
+<footer><div class="shell"><span>Xi (Angela) Fang</span><a href="#main">Back to top</a></div></footer>
+<script>
+const filters = document.querySelector('.filters');
+const buttons = [...filters.querySelectorAll('button')];
+const roles = [...document.querySelectorAll('#roles .role')];
+const status = document.querySelector('#results');
+const search = document.querySelector('.search input');
+const research = document.querySelector('#volcanic-research');
+let category = 'all';
+
+function updateRoles() {
+  const words = search.value.toLocaleLowerCase('en-NZ').trim().split(/\s+/).filter(Boolean);
+  let count = 0;
+  for (const role of roles) {
+    const text = role.textContent.toLocaleLowerCase('en-NZ');
+    const inCategory = category === 'all' || role.dataset.category.split(' ').includes(category);
+    role.hidden = !(inCategory && words.every(word => text.includes(word)));
+    count += Number(!role.hidden);
+  }
+  for (const button of buttons) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === category));
+  }
+  status.textContent = count ? `${count} ${count === 1 ? 'role' : 'roles'}` : 'No matching roles';
+}
+
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    category = button.dataset.filter;
+    updateRoles();
+  });
+}
+search.addEventListener('input', updateRoles);
+
+for (const link of document.querySelectorAll('a[href="#volcanic-research"]')) {
+  link.addEventListener('click', () => {
+    category = 'all';
+    search.value = '';
+    updateRoles();
+    research.open = true;
+  });
+}
+
+filters.hidden = false;
+search.closest('label').hidden = false;
+updateRoles();
+if (location.hash === '#volcanic-research') research.open = true;
+</script>
+</body>
+</html>
